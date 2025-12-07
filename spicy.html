@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buldak Products</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+/* ===================== FEATURE SECTION ===================== */
+.feature-section { padding: 60px 80px; }
+.feature-title { font-size: 30px; font-weight: 800; color: #d71920; margin-bottom: 30px; text-align: center; }
+.feature-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.feature-card { background: #fff5f5; border-radius: 12px; padding: 20px; text-align: center; border-left: 6px solid #d71920; transition: 0.25s ease; }
+.feature-card:hover { transform: translateY(-6px); }
+.feature-img { width: 70%; margin-bottom: 16px; }
+.feature-name { font-size: 20px; font-weight: 700; color: #d71920; }
+.feature-desc { margin-top: 8px; font-size: 15px; color: #444; }
+</style>
+</head>
+
+<body>
+<header class="header">
+    <div class="header-left">
+        <input type="text" class="search-input" placeholder="Search">
+    </div>
+    <nav class="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="index.html" class="active">Product</a>
+        <a href="#">News</a>
+        <a href="#">Event</a>
+    </nav>
+    <div class="logo">Buldak</div>
+</header>
+
+<div class="banner">Discover Your Favorite Buldak</div>
+
+<div class="main-container">
+    <aside class="filter-panel">
+        <section class="filter-group">
+            <h3 class="filter-title">Spiciness</h3>
+            <div class="filter-icon">🌶 Mild Spicy</div>
+            <div class="filter-icon">🌶🌶 Medium Spicy</div>
+            <div class="filter-icon">🌶🌶🌶 Hot Spicy</div>
+            <div class="filter-icon">🌶🌶🌶🌶 Very Spicy</div>
+            <div class="filter-icon">🌶🌶🌶🌶🌶 Extreme Spicy</div>
+        </section>
+
+        <section class="filter-group">
+            <h3 class="filter-title">Flavor</h3>
+            <span class="filter-tag">로제</span>
+            <span class="filter-tag">오리지널</span>
+            <span class="filter-tag">마요</span>
+            <span class="filter-tag">마라</span>
+            <span class="filter-tag">까르보</span>
+            <span class="filter-tag">커리</span>
+            <span class="filter-tag">치즈</span>
+            <span class="filter-tag">짜장</span>
+        </section>
+
+        <section class="filter-group">
+            <h3 class="filter-title">Types</h3>
+            <span class="filter-tag">컵라면</span>
+            <span class="filter-tag">봉지</span>
+            <span class="filter-tag">떡볶이</span>
+            <span class="filter-tag">소스</span>
+        </section>
+    </aside>
+
+    <section class="product-section">
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://i.imgur.com/KxM3QbL.png" class="product-img">
+                <div class="product-name">오리지널 불닭볶음면</div>
+                <div class="product-spicy">🌶🌶🌶🌶</div>
+                <div class="product-type">봉지라면</div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://i.imgur.com/0Q1xVdE.png" class="product-img">
+                <div class="product-name">까르보 불닭볶음면</div>
+                <div class="product-spicy">🌶🌶</div>
+                <div class="product-type">컵라면</div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://i.imgur.com/yoT5hZ2.png" class="product-img">
+                <div class="product-name">치즈 불닭볶음면</div>
+                <div class="product-spicy">🌶🌶</div>
+                <div class="product-type">봉지라면</div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://i.imgur.com/iWPt6pX.png" class="product-img">
+                <div class="product-name">마라 불닭</div>
+                <div class="product-spicy">🌶🌶🌶</div>
+                <div class="product-type">컵라면</div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://i.imgur.com/UJXpCac.png" class="product-img">
+                <div class="product-name">로제 불닭</div>
+                <div class="product-spicy">🌶</div>
+                <div class="product-type">간편식</div>
+            </div>
+
+            <div class="product-card">
+                <img src="https://i.imgur.com/4wHjnyN.png" class="product-img">
+                <div class="product-name">커리 불닭</div>
+                <div class="product-spicy">🌶🌶</div>
+                <div class="product-type">컵라면</div>
+            </div>
+        </div>
+    </section>
+</div>
+</body>
+</html>
